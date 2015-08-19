@@ -2,6 +2,12 @@
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+
+2. In the middle of a navy battle two ships come within range of each other but can't  each other through the fog... an intense battle is sure to come. Battleships intends to launch on the android playstore and itunes shop for both tablets and phones. The aesthetic will be based on world war two and as such we've tried to make the style fit as closely in with 1940s military ships as possible both in visual effects and in audio.
+
+
+3. Game screens and flow
+The game will launch onto a main menu screen from which the player can navigate up and down through text options to start a game <single player against an AI or multiplayer> or go to the game options menu. Once a game is started the player/players is/are take to a setup screen to place their ships once complete they are automatically taken into the in game screen.
 4. User Interface
 The main menu screen will consist of a background image, a battleship, and there will be text options for a single player game, player Vs AI, multiplayer game, player Vs player or options. Upon selecting an option the player will hear a sound effect that indicates to the user that the input is valid. If the player selects to start the game the main menu will be replaced with a screen that allows the player to place their different battleship on a grid, once this is done the game will commence. However if the player selects options the main menu screen will be replaced with the options screen giving the player different options that are changeable. 
 6. Assets
